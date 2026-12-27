@@ -1,5 +1,9 @@
 # New Microsoft Owner — Independent Proposal for Game Creators
 
+## Cast your vote
+
+[Vote in the GitHub community poll](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/2) to choose which improvement should come first. Sign in to GitHub to vote.
+
 I’m Lazar, an independent game creator. This is a community initiative about making it easier for small teams to build, test, and publish their first games. The title is the name of this project. I do not own Microsoft or hold a role there.
 
 ## Why I started this initiative
