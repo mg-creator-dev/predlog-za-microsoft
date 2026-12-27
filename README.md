@@ -1,27 +1,25 @@
-# Predlog za Microsoft i zajednicu autora igara
+# New Microsoft Owner — Independent Proposal for Game Creators
 
-Ovo je Lazarova nezavisna inicijativa za bolju podršku malim timovima i početnicima koji prave igre. Želim da Microsoft odgovori na konkretne predloge, a da autori javno pokažu koje bi im promene najviše pomogle.
+I’m Lazar, an independent game creator. This is a community initiative about making it easier for small teams to build, test, and publish their first games. The title is the name of this project. I do not own Microsoft or hold a role there.
 
-## Zašto pokrećem inicijativu
+## Why I started this initiative
 
-Kad praviš prvu igru, teško je da pronađeš testere, dobiješ povratne informacije i razumeš šta treba popraviti pre objave. Želim da Microsoft i Xbox olakšaju taj prvi korak. Krenuo bih od tri predloga koja mogu da se isprobaju sa malim brojem timova.
+When you build your first game, finding testers and understanding the publishing process can take time away from improving the game. I’d like Microsoft and Xbox to consider three changes and pilot them with small teams.
 
-| Predlog | Prvi korak | Kako merimo rezultat |
+| Proposal | First step | How to measure it |
 | --- | --- | --- |
-| Lakše zatvoreno testiranje | Pozivni link za testere i jedno mesto za prijavu grešaka. | Vreme do prvog testa i broj korisnih prijava po igri. |
-| Bolji početak za male studije | Besplatan početni primer igre i vodič od prvog prototipa do objave. | Koliko autora samostalno završi vodič i pokrene test. |
-| Razumljivija pravila i troškovi | Jedna stranica sa naknadama, pravilima objave, razlozima odbijanja i koracima za žalbu. | Koliko autora iz prvog pokušaja ispravno pripremi prijavu. |
+| Simpler private playtests | Offer invite links and a shared place for feedback and bug reports. | Measure time to first playtest and how many useful reports each team receives. |
+| Better onboarding | Publish a free starter game and a guide that takes developers from a prototype to publishing. | Track how many developers finish the guide and start a playtest. |
+| Clearer publishing rules | Put fees, common rejection reasons, and appeal steps on one page. | Track how many first-time submissions meet the requirements. |
 
-## Moja ambicija i put do odgovornosti
+## What I would work on in the first 90 days
 
-Želim da jednog dana vodim veliki tehnološki tim i preuzmem odgovornost za to da ova obećanja postanu merljivi rezultati. Kad bih imao priliku da ih sprovedem, u prvih 90 dana razgovarao bih sa malim studijima, napravio prototip toka za testiranje i objavio nalaze i prioritete.
+I want to lead a technology team someday and be accountable for these outcomes. I would start by interviewing small studios, prototyping the playtest process, and publishing the findings and priorities. I invite the current leadership to review the proposals.
 
-Brad Smith je potpredsedavajući i predsednik Microsofta, dok je Satya Nadella predsedavajući odbora i glavni izvršni direktor. Akcionari biraju direktore odbora. Funkcija predsednika kompanije popunjava se kroz korporativni postupak. Javna podrška može da skrene pažnju na predlog, dok odluke o rukovodstvu donosi kompanija prema svojim pravilima. Nema navedenog razloga da Brad Smith napusti funkciju. Pozivam sadašnje rukovodstvo da razmotri predloge. [Godišnji izveštaj Microsofta za 2026.](https://www.microsoft.com/investor/reports/ar26/) · [Microsoftova pravila korporativnog upravljanja](https://www.microsoft.com/en-us/Investor/corporate-governance/policies)
+Brad Smith is Microsoft's Vice Chair and President. Satya Nadella is Chairman and Chief Executive Officer. Shareholders elect board directors. Microsoft appoints its President through its corporate governance process. A public discussion can draw attention to ideas and help prioritize them. [Microsoft's 2026 annual report](https://www.microsoft.com/investor/reports/ar26/) · [Corporate governance documents](https://www.microsoft.com/en-us/Investor/corporate-governance/policies)
 
-## Poziv za mirnu javnu akciju
+## Join the public discussion
 
-Ako praviš igre, opiši jednu prepreku koju si lično imao i jedan konkretan način da se reši. Ako igraš nezavisne igre, napiši šta ti otežava da ih pronađeš ili testiraš. Podršku ćemo prikupiti kroz jednu javnu diskusiju i iz nje izdvojiti najčešće predloge za otvoreno pismo Microsoftu.
+Tell us about one problem you encountered while making, testing, or publishing a game. Explain what you tried and what would have helped. If someone has already shared your idea, react to their comment or add an example. Keep the discussion respectful and leave out personal information.
 
-**Tema prve diskusije:** Šta bi ti najviše pomoglo da napraviš, testiraš ili objaviš prvu igru?
-
-U odgovoru napiši šta si pokušao, gde si zapeo i kako bi izgledalo bolje rešenje. Od učesnika tražimo da kritikuju odluke i proizvode, poštuju ljude i izostave lične podatke. Glasovi u diskusiji služe za određivanje prioriteta predloga.
+[Share your experience on GitHub](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/issues/1)
