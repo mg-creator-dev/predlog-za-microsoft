@@ -29,3 +29,13 @@ Brad Smith is Microsoft's Vice Chair and President. Satya Nadella is Chairman an
 Tell us about one problem you encountered while making, testing, or publishing a game. Explain what you tried and what would have helped. If someone has already shared your idea, react to their comment or add an example. Keep the discussion respectful and leave out personal information.
 
 [Share your experience on GitHub](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/issues/1)
+
+## How to take part
+
+1. [Vote on Microsoft’s consumer priorities](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/4). Choose account security, Xbox pricing, Copilot, or affordable offline Office.
+2. [Vote on support for new Xbox developers](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/2). Pick the change that would help you ship a first game.
+3. [Read the first 90 days plan and leave feedback](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/issues/3). Tell me what you tried, how it affected you, and what you want Microsoft to change. Please keep account information and private details out of comments.
+
+I will use the vote totals and concrete examples to decide which proposals to raise first and to show Microsoft where customers want answers. Corporate appointments follow Microsoft’s own governance process. Participation is free.
+
+If you know someone who uses Xbox, Windows, or Microsoft 365, you can send them [the direct voting link](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/4).
