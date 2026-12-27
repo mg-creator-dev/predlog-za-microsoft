@@ -1,5 +1,7 @@
 # New Microsoft Owner — Independent Proposal for Game Creators
 
+**Microsoft reform vote** — [Choose which reform should come first](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/4) and [read what I would do in my first 90 days](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/issues/3).
+
 ## Cast your vote
 
 [Vote in the GitHub community poll](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/2) to choose which improvement should come first. Sign in to GitHub to vote.
