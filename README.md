@@ -1,10 +1,13 @@
-# New Microsoft Owner — Independent Proposal for Game Creators
-
-**Microsoft reform vote** — [Choose which reform should come first](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/4) and [read what I would do in my first 90 days](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/issues/3).
+# New Microsoft Owner — Independent Community Proposal
 
 ## Cast your vote
 
-[Vote in the GitHub community poll](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/2) to choose which improvement should come first. Sign in to GitHub to vote.
+| Choose a poll | What you can vote on |
+| --- | --- |
+| [Microsoft reforms](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/4) | Account security, Xbox pricing, Copilot, or affordable offline Office |
+| [Support for first-time Xbox developers](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/2) | Private playtests, a starter guide, or clearer publishing rules |
+
+Sign in to GitHub and select the change you want to see first. [Read my first 90 days plan and leave feedback](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/issues/3).
 
 I’m Lazar, an independent game creator. This is a community initiative about making it easier for small teams to build, test, and publish their first games. The title is the name of this project. I do not own Microsoft or hold a role there.
 
