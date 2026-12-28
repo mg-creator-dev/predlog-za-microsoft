@@ -18,7 +18,7 @@
 
 Sign in to GitHub and select the change you want to see first. [Read my first 90 days plan and leave feedback](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/issues/3).
 
-I’m Lazar, an independent game creator. This is a community initiative about making it easier for small teams to build, test, and publish their first games. The title is the name of this project. I do not own Microsoft or hold a role there.
+I’m MG Creator, an independent game creator. This is a community initiative about making it easier for small teams to build, test, and publish their first games. The title is the name of this project. I do not own Microsoft or hold a role there.
 
 ## Why I started this initiative
 
