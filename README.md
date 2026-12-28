@@ -1,5 +1,14 @@
 # New Microsoft Owner — Independent Community Proposal
 
+**[Vote on fairer Xbox game and Game Pass prices](https://github.com/lazarglodjovic74-arch/predlog-za-microsoft/discussions/4)**
+
+## What I would change about Xbox pricing
+
+- **Lower the cost of buying games.** I would pilot lower launch prices for selected Xbox-published games, keep the standard edition easy to find, and ask partner publishers to offer more demos and timed trials.
+- **Offer a cheaper Game Pass option.** I would test a lower-cost plan with a rotating game library and let players choose whether to pay for extras such as cloud gaming or day-one access. Every plan would show what’s included, the monthly price, the 12-month cost, and the renewal price.
+- **Make prices fairer across regions.** I would review affordability by country, show the total before checkout, and publish where the price pilots lowered what players actually paid.
+
+
 ## Cast your vote
 
 | Choose a poll | What you can vote on |
